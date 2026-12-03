@@ -1,172 +1,401 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Mohammed Abdallah is an IT professional specializing in infrastructure, systems, and reliable digital solutions."
-    />
-    <title>Mohammed Abdallah | IT Professional</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="site-header" aria-label="Main navigation">
-        <a class="brand" href="#home" aria-label="Mohammed Abdallah home">
-          <span class="brand-mark">MA</span>
-          <span>Mohammed Abdallah</span>
-        </a>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Cloud & Systems Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-          <span></span>
-          <span></span>
-          <span></span>
-          <span class="sr-only">Toggle menu</span>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span>AR<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle Dark/Light Mode">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
         </button>
 
-        <nav id="nav-links" class="nav-links">
-          <a class="active" href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#expertise">Expertise</a>
-          <a href="#projects">Projects</a>
-          <a class="nav-contact" href="#contact">Let's talk</a>
-        </nav>
-      </header>
-
-      <main>
-        <section id="home" class="hero">
-          <div class="hero-copy">
-            <p class="eyebrow"><span></span> Available for opportunities</p>
-            <h1>IT Professional</h1>
-            <p class="hero-lead">
-              I keep systems running, teams connected, and technology
-              <strong>working for people.</strong>
-            </p>
-            <p class="hero-description">
-              Specializing in IT infrastructure, technical support, and reliable
-              digital solutions that help organizations perform at their best.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#projects">
-                View my work
-                <span aria-hidden="true">↗</span>
-              </a>
-              <a class="button button-secondary" href="#contact">Get in touch</a>
-            </div>
-          </div>
-
-          <div class="hero-visual" aria-label="IT professional profile illustration">
-            <div class="visual-grid"></div>
-            <div class="portrait-frame">
-              <div class="portrait-placeholder">
-                <span class="portrait-monogram">MA</span>
-                <svg viewBox="0 0 400 520" aria-hidden="true">
-                  <path d="M110 520V238C110 138 183 78 260 78c93 0 140 78 140 174v268" />
-                  <circle cx="245" cy="220" r="74" />
-                  <path d="M171 220c8-70 43-108 74-108 45 0 74 42 74 108" />
-                  <path d="M158 520c0-105 39-174 87-174s87 69 87 174" />
-                  <path d="M192 267c15 24 91 24 106 0" />
-                </svg>
-              </div>
-              <span class="availability-badge">
-                <i></i>
-                Open to work
-              </span>
-            </div>
-            <div class="tech-card card-top">
-              <span class="tech-icon">⌁</span>
-              <div>
-                <small>Systems</small>
-                <strong>Online</strong>
-              </div>
-            </div>
-            <div class="tech-card card-bottom">
-              <span class="tech-icon">✓</span>
-              <div>
-                <small>Support</small>
-                <strong>Resolved</strong>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="expertise" class="expertise">
-          <div class="section-heading">
-            <p class="section-kicker">What I do</p>
-            <h2>Core expertise</h2>
-          </div>
-          <div class="expertise-grid">
-            <article>
-              <span class="expertise-number">01</span>
-              <div class="expertise-icon" aria-hidden="true">▦</div>
-              <h3>IT Infrastructure</h3>
-              <p>Network configuration, system administration, and reliable infrastructure support.</p>
-            </article>
-            <article>
-              <span class="expertise-number">02</span>
-              <div class="expertise-icon" aria-hidden="true">◎</div>
-              <h3>Technical Support</h3>
-              <p>Fast, clear troubleshooting that resolves issues and reduces downtime.</p>
-            </article>
-            <article>
-              <span class="expertise-number">03</span>
-              <div class="expertise-icon" aria-hidden="true">◇</div>
-              <h3>Digital Solutions</h3>
-              <p>Practical tools and workflows that make everyday technology easier to use.</p>
-            </article>
-          </div>
-        </section>
-
-        <section id="about" class="about">
-          <div>
-            <p class="section-kicker">About me</p>
-            <h2>Technology should feel dependable.</h2>
-          </div>
-          <p>
-            I combine a structured approach with practical problem-solving to deliver
-            secure, efficient technology support. My goal is simple: remove obstacles,
-            improve systems, and help people do their best work.
-          </p>
-        </section>
-
-        <section id="projects" class="projects">
-          <div class="section-heading">
-            <p class="section-kicker">Selected work</p>
-            <h2>Projects & experience</h2>
-          </div>
-          <div class="project-card">
-            <div class="project-index">01</div>
-            <div>
-              <p class="project-type">Infrastructure</p>
-              <h3>Workplace IT Operations</h3>
-              <p>Supporting users, improving device reliability, and maintaining efficient daily operations.</p>
-            </div>
-            <span class="project-arrow" aria-hidden="true">↗</span>
-          </div>
-        </section>
-
-        <section id="contact" class="contact">
-          <p class="section-kicker">Start a conversation</p>
-          <h2>Let's solve your next IT challenge.</h2>
-          <a class="button button-primary" href="mailto:hello@mohammedabdallah.com">
-            hello@mohammedabdallah.com
-            <span aria-hidden="true">↗</span>
-          </a>
-        </section>
-      </main>
-
-      <footer>
-        <p>© <span id="year"></span> Mohammed Abdallah</p>
-        <a href="#home">Back to top ↑</a>
-      </footer>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
     </div>
-    <script src="script.js"></script>
-  </body>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            Available for Infrastructure & DevOps Consulting
+          </div>
+          <h1 class="hero-title">Hi, I'm <span class="gradient-text">Alex Rivera</span></h1>
+          <h2 class="hero-subtitle">
+            <span class="prompt-prefix">\$</span> <span id="typed-role"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            I architect resilient cloud infrastructure, automate zero-downtime CI/CD pipelines, and harden enterprise networks against modern security threats.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Systems</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal -->
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">alex@prod-cluster:~</span>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <div class="terminal-line">
+              <span class="t-prompt">alex@prod-cluster:~\$</span> whoami --verbose
+            </div>
+            <div class="terminal-output">
+              Role: Senior Cloud & DevOps Architect<br />
+              Uptime: 99.99% SLA across 40+ microservices<br />
+              Focus: Kubernetes, Terraform, Zero-Trust Security
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">alex@prod-cluster:~\$</span> kubectl get nodes
+            </div>
+            <div class="terminal-output">
+              NAME &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STATUS &nbsp;&nbsp;ROLES &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VERSION<br />
+              us-east-1a &nbsp;&nbsp;&nbsp;<span class="t-green">Ready</span> &nbsp;&nbsp;&nbsp;control-plane &nbsp;v1.31.2<br />
+              us-east-1b &nbsp;&nbsp;&nbsp;<span class="t-green">Ready</span> &nbsp;&nbsp;&nbsp;worker &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v1.31.2
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">alex@prod-cluster:~\$</span> <span class="t-hint">Type 'help' below for commands</span>
+            </div>
+            <div id="terminal-history"></div>
+            <div class="terminal-input-row">
+              <span class="t-prompt">alex@prod-cluster:~\$</span>
+              <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal command input" placeholder="help, skills, certs, clear..." />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// TECHNICAL STACK</span>
+          <h2 class="section-title">Infrastructure & Engineering Skills</h2>
+        </div>
+
+        <div class="filter-bar" id="skill-filters">
+          <button class="filter-btn active" data-filter="all">All Domains</button>
+          <button class="filter-btn" data-filter="cloud">Cloud & IaC</button>
+          <button class="filter-btn" data-filter="devops">DevOps & Containers</button>
+          <button class="filter-btn" data-filter="security">Security & Networking</button>
+          <button class="filter-btn" data-filter="code">Programming & Scripting</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <div class="skill-card" data-category="cloud">
+            <div class="skill-top">
+              <span class="skill-name">AWS / GCP Architecture</span>
+              <span class="skill-level">95%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 95%"></div></div>
+            <p class="skill-meta">VPC, EKS, IAM, Lambda, S3, CloudFront</p>
+          </div>
+
+          <div class="skill-card" data-category="cloud">
+            <div class="skill-top">
+              <span class="skill-name">Terraform & OpenTofu</span>
+              <span class="skill-level">92%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 92%"></div></div>
+            <p class="skill-meta">Multi-region modules, state locking, drift detection</p>
+          </div>
+
+          <div class="skill-card" data-category="devops">
+            <div class="skill-top">
+              <span class="skill-name">Kubernetes & Helm</span>
+              <span class="skill-level">90%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+            <p class="skill-meta">Service mesh (Istio), autoscaling, GitOps with ArgoCD</p>
+          </div>
+
+          <div class="skill-card" data-category="devops">
+            <div class="skill-top">
+              <span class="skill-name">CI/CD & Observability</span>
+              <span class="skill-level">94%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 94%"></div></div>
+            <p class="skill-meta">GitHub Actions, Prometheus, Grafana, OpenTelemetry</p>
+          </div>
+
+          <div class="skill-card" data-category="security">
+            <div class="skill-top">
+              <span class="skill-name">Zero-Trust & DevSecOps</span>
+              <span class="skill-level">88%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 88%"></div></div>
+            <p class="skill-meta">HashiCorp Vault, Trivy, SIEM, mTLS, WAF</p>
+          </div>
+
+          <div class="skill-card" data-category="code">
+            <div class="skill-top">
+              <span class="skill-name">Python, Go & Bash</span>
+              <span class="skill-level">90%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+            <p class="skill-meta">CLI tooling, automated remediation, REST APIs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// DEPLOYMENTS</span>
+          <h2 class="section-title">Featured Infrastructure Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-type">Cloud Infrastructure</span>
+              <span class="project-status">Production</span>
+            </div>
+            <h3 class="project-title">Multi-Region Active-Active EKS Platform</h3>
+            <p class="project-desc">
+              Designed an automated multi-region Kubernetes platform serving 12M+ daily requests with automated failover and 38% cloud spend reduction.
+            </p>
+            <div class="tech-tags">
+              <span>Terraform</span>
+              <span>AWS EKS</span>
+              <span>ArgoCD</span>
+              <span>Istio</span>
+            </div>
+            <button class="btn-link open-modal-btn" data-project="eks">View Architecture Details &rarr;</button>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-type">DevSecOps Pipeline</span>
+              <span class="project-status">Open Source</span>
+            </div>
+            <h3 class="project-title">Zero-Trust Secret Rotation Engine</h3>
+            <p class="project-desc">
+              Built a Go-based operator that automatically rotates database credentials and TLS certificates across 150+ containerized workloads every 24 hours.
+            </p>
+            <div class="tech-tags">
+              <span>Go</span>
+              <span>HashiCorp Vault</span>
+              <span>Kubernetes</span>
+              <span>gRPC</span>
+            </div>
+            <button class="btn-link open-modal-btn" data-project="vault">View Architecture Details &rarr;</button>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-type">Observability</span>
+              <span class="project-status">Enterprise</span>
+            </div>
+            <h3 class="project-title">Unified Telemetry & Incident Auto-Remediation</h3>
+            <p class="project-desc">
+              Consolidated fragmented logs and metrics into a single OpenTelemetry pipeline with automated Python runbooks that cut MTTR by 62%.
+            </p>
+            <div class="tech-tags">
+              <span>OpenTelemetry</span>
+              <span>Prometheus</span>
+              <span>Python</span>
+              <span>Grafana</span>
+            </div>
+            <button class="btn-link open-modal-btn" data-project="telemetry">View Architecture Details &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Certifications -->
+    <section id="experience" class="section">
+      <div class="container two-col-grid">
+        <div>
+          <div class="section-header">
+            <span class="section-tag">// CAREER LOG</span>
+            <h2 class="section-title">Experience</h2>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date">2023 — Present</span>
+              <h3 class="timeline-role">Lead Cloud & DevOps Engineer</h3>
+              <p class="timeline-org">Stratos Cloud Systems</p>
+              <p class="timeline-desc">Leading platform engineering for 60+ developers; migrated legacy monoliths to event-driven Kubernetes microservices.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date">2020 — 2023</span>
+              <h3 class="timeline-role">Systems & Security Administrator</h3>
+              <p class="timeline-org">Apex FinTech Solutions</p>
+              <p class="timeline-desc">Managed SOC 2 Type II compliance infrastructure, automated Linux server hardening via Ansible, and cut deployment times by 75%.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date">2018 — 2020</span>
+              <h3 class="timeline-role">Network & Infrastructure Analyst</h3>
+              <p class="timeline-org">NetCore Enterprise</p>
+              <p class="timeline-desc">Administered hybrid data center routing, BGP peering, and 24/7 incident response across 400+ Linux/Windows nodes.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-header">
+            <span class="section-tag">// CREDENTIALS</span>
+            <h2 class="section-title">Certifications</h2>
+          </div>
+
+          <div class="certs-list">
+            <div class="cert-card">
+              <div class="cert-badge">AWS</div>
+              <div>
+                <h4>AWS Certified Solutions Architect — Professional</h4>
+                <p>Amazon Web Services • Active</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-badge">CKA</div>
+              <div>
+                <h4>Certified Kubernetes Administrator (CKA)</h4>
+                <p>Cloud Native Computing Foundation • Active</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-badge">SEC+</div>
+              <div>
+                <h4>CompTIA Security+ & CISSP Associate</h4>
+                <p>CompTIA / (ISC)² • Active</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-badge">TF</div>
+              <div>
+                <h4>HashiCorp Certified: Terraform Associate</h4>
+                <p>HashiCorp • Active</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">// INITIATE HANDSHAKE</span>
+          <h2 class="section-title">Let's Build Resilient Systems</h2>
+          <p class="contact-desc">
+            Looking for a Cloud Architect, DevOps Lead, or Security Consultant? Send a message or copy my direct email below.
+          </p>
+
+          <div class="email-box">
+            <code id="email-text">alex.rivera@sysops-demo.io</code>
+            <button id="copy-email-btn" class="btn btn-secondary btn-sm">Copy Email</button>
+          </div>
+          <span id="copy-feedback" class="feedback-text" aria-live="polite"></span>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Jane Doe" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Work Email</label>
+            <input type="email" id="email" name="email" required placeholder="jane@company.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project or Role Details</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell me about your infrastructure goals..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Transmit Message</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Alex Rivera. All systems operational.</p>
+      <div class="social-links">
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#home">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Architecture Modal -->
+  <div id="project-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" aria-label="Close modal">&times;</button>
+      <span class="section-tag" id="modal-tag">// ARCHITECTURE OVERVIEW</span>
+      <h3 id="modal-title" class="modal-title">Project Title</h3>
+      <p id="modal-body" class="modal-body"></p>
+      <div class="modal-metrics" id="modal-metrics"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
